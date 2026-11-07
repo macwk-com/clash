@@ -112,3 +112,10 @@
 +.pandora.xiaomi.com
 +.p2p.mi.com
 +.data.mistat.xiaomi.com
+
+# --------- 运营商设备上报 / 小米遥测（精确域名） ---------
+dm.wo.com.cn
+a.fxltsbl.com
+b.fxltsbl.com
+m.fxltsbl.com
+event-log.cnbj1.mi-fds.com
