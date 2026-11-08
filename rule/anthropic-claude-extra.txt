@@ -2,6 +2,21 @@ anthropic.auth0.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
 
+cdn.growthbook.io
+storage.googleapis.com
+
++.anthropic.com.cn
++.interface.feedback
++.lcicat.org
++.lcicollections.org
++.mcpservertest.online
++.modelcontextprotocol.com
++.modelcontextprotocol.io
++.modelcontextprotocol.net
++.modelcontextprotocol.org
++.muthos.com
++.sillylittleguy.org
+
 +.sentry.io
 +.statsigapi.net
 +.us5.datadoghq.com
