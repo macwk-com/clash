@@ -1,0 +1,123 @@
+# 由 gen-loon.sh 自动生成，请修改 rule/*.txt 后重新生成
+
+DOMAIN-SUFFIX,buychennai.com
+DOMAIN-SUFFIX,pages-gist.com
+DOMAIN-SUFFIX,filefreshgrape.com
+DOMAIN-SUFFIX,melokfolder.com
+
+# Common PCDN
+DOMAIN-SUFFIX,bsccdn.net
+DOMAIN-SUFFIX,bsclink.cn
+DOMAIN-SUFFIX,bsgslb.cn
+DOMAIN-SUFFIX,gjfzpt.cn
+DOMAIN-SUFFIX,ietheivaicai.com
+DOMAIN-SUFFIX,jomodns.cn
+DOMAIN-SUFFIX,kuiniuca.com
+DOMAIN-SUFFIX,nexusedgeio.com
+DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,pkoplink.com
+DOMAIN-SUFFIX,pplive-p2p.com
+DOMAIN-SUFFIX,saxysec.com
+DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,uhabo.com
+DOMAIN-SUFFIX,xycdn.com
+DOMAIN-SUFFIX,yfcloud.com
+DOMAIN-SUFFIX,pcdn.yximgs.com
+DOMAIN-SUFFIX,kspcdn.com
+DOMAIN-SUFFIX,ws-p2p.com
+
+# --------- iQIYI (爱奇艺) ---------
+DOMAIN-SUFFIX,data-qvs.iqiyi.com
+DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
+DOMAIN-SUFFIX,m-pcdn-info.iqiyi.com
+DOMAIN-SUFFIX,m-pcdn-info.is.iqiyi.com
+DOMAIN-SUFFIX,pcdn-ali.iqiyi.com
+DOMAIN-SUFFIX,pcdn-bj.iqiyi.com
+DOMAIN-SUFFIX,pcdn-clients.iqiyi.com
+DOMAIN-SUFFIX,pcdn-dispatch.iqiyi.com
+DOMAIN-SUFFIX,pcdn.iqiyi.com
+
+# --------- Alibaba (Youku, etc. - 优酷) ---------
+DOMAIN-SUFFIX,acs.youku.com
+DOMAIN-SUFFIX,pcdn.livelive.cn
+DOMAIN-SUFFIX,pcdn.volcvideo.com
+DOMAIN-SUFFIX,cibn-pcdn.youku.com
+DOMAIN-SUFFIX,p2p.youku.com
+DOMAIN-SUFFIX,pcdn-ali.youku.com
+DOMAIN-SUFFIX,pcdn.youku.com
+
+# --------- Tencent (腾讯) ---------
+DOMAIN-SUFFIX,p.tencentmusic.com
+DOMAIN-SUFFIX,vlivep2p.tc.qq.com
+DOMAIN-SUFFIX,musicps.p2p.qq.com
+DOMAIN-SUFFIX,p2p.l.qq.com
+DOMAIN-SUFFIX,p2p.qq.com
+DOMAIN-SUFFIX,p2p.vod.v.qq.com
+DOMAIN-SUFFIX,p2ptun.qq.com
+DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
+DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
+DOMAIN-SUFFIX,twns.p2ptun.qq.com
+DOMAIN-SUFFIX,pcdn-a.l.qq.com
+DOMAIN-SUFFIX,pcdn-rt.l.qq.com
+DOMAIN-SUFFIX,pcdn.l.qq.com
+
+# --------- Bilibili (B站) ---------
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,p2p.bilibili.com
+DOMAIN-SUFFIX,pcdn.bilibili.com
+DOMAIN-SUFFIX,upos-bstar-pcdn.bilivideo.com
+DOMAIN-SUFFIX,upos-sz-pcdn.bilivideo.com
+
+# --------- Xunlei (迅雷) ---------
+DOMAIN-SUFFIX,down.sandai.net
+DOMAIN-SUFFIX,hub.p2p.xunlei.com
+DOMAIN-SUFFIX,p2p.xunlei.com
+DOMAIN-SUFFIX,pcdn.cloud.xunlei.com
+
+# --------- Baidu (百度) ---------
+DOMAIN-SUFFIX,d.pcs.baidu.com
+DOMAIN-SUFFIX,p.bokecc.com
+DOMAIN-SUFFIX,p2p.baidupcs.com
+
+# --------- Douyu / Huya (斗鱼 / 虎牙) ---------
+DOMAIN-SUFFIX,p2p.huya.com
+DOMAIN-SUFFIX,stun.douyucdn.cn
+DOMAIN-SUFFIX,stun.hitv.com
+DOMAIN-SUFFIX,stun1.douyucdn.cn
+DOMAIN-SUFFIX,dyp2p-ali.douyucdn.cn
+DOMAIN-SUFFIX,dyp2p-hw.douyucdn.cn
+DOMAIN-SUFFIX,p2p-ali.douyucdn.cn
+DOMAIN-SUFFIX,p2pchunk-hw.douyucdn.cn
+DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn
+DOMAIN-SUFFIX,p2pchunk-ws.douyucdn.cn
+DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
+DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
+DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn
+DOMAIN-SUFFIX,p2plog.douyucdn.cn
+DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+
+# --------- 其他视频平台 ---------
+DOMAIN-SUFFIX,pcdn.xmcdn.com
+DOMAIN-SUFFIX,pcdn.ksyun.com
+DOMAIN-SUFFIX,pcdn.mgtv.com
+DOMAIN-SUFFIX,p2p.wasu.cn
+DOMAIN-SUFFIX,pcdn.wasu.cn
+DOMAIN-SUFFIX,p2p.cctv.cn
+
+# --------- 游戏平台 ---------
+DOMAIN-SUFFIX,p2p.wanmei.com
+
+# --------- 智能硬件 (IoT) ---------
+DOMAIN-SUFFIX,gw.smart.jd.com
+DOMAIN-SUFFIX,router-app-api.jd.com
+DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,pandora.xiaomi.com
+DOMAIN-SUFFIX,p2p.mi.com
+DOMAIN-SUFFIX,data.mistat.xiaomi.com
+
+# --------- 运营商设备上报 / 小米遥测（精确域名） ---------
+DOMAIN,dm.wo.com.cn
+DOMAIN,a.fxltsbl.com
+DOMAIN,b.fxltsbl.com
+DOMAIN,m.fxltsbl.com
+DOMAIN,event-log.cnbj1.mi-fds.com

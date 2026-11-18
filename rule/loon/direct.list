@@ -1,0 +1,52 @@
+# 由 gen-loon.sh 自动生成，请修改 rule/*.txt 后重新生成
+
+# 监控管家域名
+DOMAIN-SUFFIX,anythinktech.com
+DOMAIN-SUFFIX,icamra.com
+DOMAIN-SUFFIX,aiot99.com
+
+# 国内小程序域名
+DOMAIN-SUFFIX,91taogu.com
+DOMAIN-SUFFIX,baobaohehu.com
+DOMAIN-SUFFIX,51bojun.com
+DOMAIN-SUFFIX,qmxzn.net
+DOMAIN-SUFFIX,mandrillvr.com
+DOMAIN-SUFFIX,52leju.com
+
+# ecoflow
+DOMAIN-SUFFIX,ecoflow.com
+
+# 其它国内网站域名
+DOMAIN-SUFFIX,ywyj.cn
+DOMAIN-SUFFIX,artd.pro
+DOMAIN-SUFFIX,medsta.cn
+DOMAIN-SUFFIX,mtzs.top
+DOMAIN-SUFFIX,icecmspro.com
+DOMAIN-SUFFIX,yanhuopro.com
+DOMAIN-SUFFIX,czrct.com
+DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,jlc-jdgf.com
+DOMAIN-SUFFIX,pn532.com
+DOMAIN-SUFFIX,catlqbj.com
+DOMAIN-SUFFIX,continew.top
+DOMAIN-SUFFIX,zhontai.net
+DOMAIN-SUFFIX,smartadmin.vip
+DOMAIN-SUFFIX,vben.pro
+DOMAIN-SUFFIX,wencodes.com
+DOMAIN-SUFFIX,tianai.cloud
+DOMAIN-SUFFIX,v-club.com
+DOMAIN-SUFFIX,creatorsdaily.com
+DOMAIN-SUFFIX,yixiu.co
+DOMAIN-SUFFIX,taoboss.com
+DOMAIN-SUFFIX,wayos.com
+DOMAIN-SUFFIX,juyouenglish.com
+
+IP-CIDR,43.231.145.10/32,no-resolve
+IP-CIDR,43.231.161.0/24,no-resolve
+
+IP-CIDR,103.73.220.0/24,no-resolve
+IP-CIDR,45.89.235.0/24,no-resolve
+IP-CIDR,162.211.228.0/24,no-resolve
+IP-CIDR,104.224.157.0/24,no-resolve
+IP-CIDR,185.248.86.0/24,no-resolve
