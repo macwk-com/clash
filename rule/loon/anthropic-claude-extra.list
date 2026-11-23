@@ -6,6 +6,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 
 DOMAIN,cdn.growthbook.io
 DOMAIN,storage.googleapis.com
+DOMAIN,fcmtoken.googleapis.com
 
 DOMAIN-SUFFIX,anthropic.com.cn
 DOMAIN-SUFFIX,interface.feedback
@@ -28,4 +29,14 @@ DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,sift.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
 DOMAIN-SUFFIX,usefathom.com
+DOMAIN-SUFFIX,r.stripe.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
+
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.0.0/16,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve

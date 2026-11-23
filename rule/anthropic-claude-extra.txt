@@ -4,6 +4,7 @@ anthropic.com.cdn.cloudflare.net
 
 cdn.growthbook.io
 storage.googleapis.com
+fcmtoken.googleapis.com
 
 +.anthropic.com.cn
 +.interface.feedback
@@ -26,4 +27,10 @@ browser-intake-us5-datadoghq.com
 +.sift.com
 +.intercom.io
 +.intercomcdn.com
++.intercomassets.com
++.intercom-messenger.com
 +.usefathom.com
++.r.stripe.com
++.challenges.cloudflare.com
++.withpersona.com
++.yoti.com

@@ -27,6 +27,7 @@ ip() {
 
 test_rules()   { domain rule/test-domain.txt;   echo; ip rule/test-ip.txt; }
 direct_rules() { domain rule/direct-domain.txt; echo; ip rule/direct-ip.txt; }
+claude_rules() { domain rule/anthropic-claude-extra.txt; echo; ip rule/anthropic-ip.txt; }
 
 # gen <输出名> <生成命令...>
 gen() {
@@ -37,7 +38,7 @@ gen() {
 
 gen block                  domain rule/block.txt
 gen proxy                  domain rule/proxy.txt
-gen anthropic-claude-extra domain rule/anthropic-claude-extra.txt
+gen anthropic-claude-extra claude_rules
 gen bitget                 domain rule/bitget.txt
 gen bybit-eu               domain rule/bybit-eu.txt
 gen plasma-one             domain rule/plasma-one.txt
