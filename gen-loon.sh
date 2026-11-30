@@ -25,9 +25,17 @@ ip() {
   }' "$1"
 }
 
+# classical yaml：取 payload 里的 "- 规则" 行原样输出（DOMAIN-KEYWORD / IP-ASN 等 Loon 语法相同）
+classical() {
+  awk '{
+    sub(/\r$/, "")
+    if ($0 ~ /^[ \t]*-[ \t]*/) { sub(/^[ \t]*-[ \t]*/, ""); print }
+  }' "$1"
+}
+
 test_rules()   { domain rule/test-domain.txt;   echo; ip rule/test-ip.txt; }
 direct_rules() { domain rule/direct-domain.txt; echo; ip rule/direct-ip.txt; }
-claude_rules() { domain rule/anthropic-claude-extra.txt; echo; ip rule/anthropic-ip.txt; }
+claude_rules() { domain rule/anthropic-claude-extra.txt; echo; classical rule/anthropic-claude-classical.yml; echo; ip rule/anthropic-ip.txt; }
 
 # gen <输出名> <生成命令...>
 gen() {

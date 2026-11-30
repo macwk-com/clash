@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-KEYWORD,anthropic
+  - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,datadog
   - DOMAIN-KEYWORD,sentry
   - DOMAIN-KEYWORD,sift

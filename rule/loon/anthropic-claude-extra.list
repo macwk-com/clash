@@ -37,6 +37,13 @@ DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
 
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,datadog
+DOMAIN-KEYWORD,sentry
+DOMAIN-KEYWORD,sift
+IP-ASN,399358,no-resolve
+
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR,153.61.0.0/16,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
