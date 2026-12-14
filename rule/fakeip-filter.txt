@@ -14,7 +14,6 @@
 +.local
 +.localdomain
 +.localhost
-*.mcdn.bilivideo.cn
 *.music.163.com
 *.music.migu.cn
 *.n.n.srv.nintendo.net
@@ -49,6 +48,7 @@
 +.orayimg.com
 +.pingan.com.cn
 +.pool.ntp.org
++.push.apple.com
 +.pub.3gppnetwork.org
 +.sandai.net
 +.srv.nintendo.net

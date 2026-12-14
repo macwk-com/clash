@@ -1,10 +1,9 @@
 anthropic.auth0.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
+servd-anthropic-website.b-cdn.net
 
 cdn.growthbook.io
-storage.googleapis.com
-fcmtoken.googleapis.com
 
 +.anthropic.com.cn
 +.interface.feedback
@@ -25,6 +24,7 @@ browser-intake-us5-datadoghq.com
 
 +.hcaptcha.com
 +.sift.com
++.siftscience.com
 +.intercom.io
 +.intercomcdn.com
 +.intercomassets.com

@@ -29,7 +29,7 @@ ip() {
 classical() {
   awk '{
     sub(/\r$/, "")
-    if ($0 ~ /^[ \t]*-[ \t]*/) { sub(/^[ \t]*-[ \t]*/, ""); print }
+    if ($0 ~ /^[ \t]*-[ \t]*/ && $0 !~ /PROCESS-NAME/) { sub(/^[ \t]*-[ \t]*/, ""); print }
   }' "$1"
 }
 

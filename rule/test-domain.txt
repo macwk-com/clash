@@ -18,7 +18,6 @@
 +.browserleaks.net
 +.dnsleaktest.org
 +.1-b.net
-+.workers.dev
 +.jsonp-ip.com
 +.sspanel.net
 +.dnsleaktest.com
@@ -46,3 +45,9 @@
 +.ip2proxy.com
 +.vpnapi.io
 +.l.google.com
++.scamalytics.com
++.ipqualityscore.com
++.ipapi.is
++.abuseipdb.com
++.pixelscan.net
++.creepjs.com

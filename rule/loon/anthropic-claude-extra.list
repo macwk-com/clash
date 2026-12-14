@@ -3,10 +3,9 @@
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,servd-anthropic-website.b-cdn.net
 
 DOMAIN,cdn.growthbook.io
-DOMAIN,storage.googleapis.com
-DOMAIN,fcmtoken.googleapis.com
 
 DOMAIN-SUFFIX,anthropic.com.cn
 DOMAIN-SUFFIX,interface.feedback
@@ -27,6 +26,7 @@ DOMAIN,browser-intake-us5-datadoghq.com
 
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,sift.com
+DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,intercomassets.com
@@ -39,9 +39,6 @@ DOMAIN-SUFFIX,yoti.com
 
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,datadog
-DOMAIN-KEYWORD,sentry
-DOMAIN-KEYWORD,sift
 IP-ASN,399358,no-resolve
 
 IP-CIDR,160.79.104.0/21,no-resolve
