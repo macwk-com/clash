@@ -1,4 +1,4 @@
-# 由 gen-loon.sh 自动生成，请修改 rule/*.txt 后重新生成
+# 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
 
 DOMAIN-SUFFIX,yalala.com
 DOMAIN-SUFFIX,whois.pconline.com.cn
