@@ -9,6 +9,7 @@
 +.fast.com
 +.speedcheck.org
 +.speedtest.net
++.ooklaserver.net
 +.speedtest.cn
 +.ustc.edu.cn
 +.dnscheck.tools
