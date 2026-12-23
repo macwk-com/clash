@@ -11,8 +11,7 @@ DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,speedcheck.org
 DOMAIN-SUFFIX,speedtest.net
-DOMAIN-SUFFIX,speedtest.cn
-DOMAIN-SUFFIX,ustc.edu.cn
+DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,dnscheck.tools
 DOMAIN-SUFFIX,whoer.net
 DOMAIN-SUFFIX,browserleaks.com
@@ -53,6 +52,8 @@ DOMAIN-SUFFIX,ipapi.is
 DOMAIN-SUFFIX,abuseipdb.com
 DOMAIN-SUFFIX,pixelscan.net
 DOMAIN-SUFFIX,creepjs.com
+DOMAIN-SUFFIX,measurementlab.net
+DOMAIN-SUFFIX,measurement-lab.org
 
 IP-CIDR,142.251.215.0/24,no-resolve
 IP-CIDR,74.125.250.0/24,no-resolve

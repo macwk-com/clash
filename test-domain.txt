@@ -10,8 +10,6 @@
 +.speedcheck.org
 +.speedtest.net
 +.ooklaserver.net
-+.speedtest.cn
-+.ustc.edu.cn
 +.dnscheck.tools
 +.whoer.net
 +.browserleaks.com
@@ -52,3 +50,5 @@
 +.abuseipdb.com
 +.pixelscan.net
 +.creepjs.com
++.measurementlab.net
++.measurement-lab.org
