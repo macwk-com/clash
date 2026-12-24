@@ -1,0 +1,17 @@
+# 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
+
+# NodeSeek
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,nodeseek.org
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,nodequality.com
+DOMAIN-SUFFIX,nodeget.com
+DOMAIN-SUFFIX,deepflood.com
+DOMAIN-SUFFIX,22112211.xyz
+
+# NodeLoc
+DOMAIN-SUFFIX,nodeloc.com
+
+# LINUX DO
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,ldstatic.com

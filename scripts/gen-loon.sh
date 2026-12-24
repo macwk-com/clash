@@ -51,6 +51,7 @@ gen bitget                 domain bitget.txt
 gen bybit-eu               domain bybit-eu.txt
 gen plasma-one             domain plasma-one.txt
 gen douyin-extra           domain douyin-extra.txt
+gen forum                  domain forum.txt
 gen test                   test_rules
 gen direct                 direct_rules
 
@@ -60,7 +61,7 @@ if [ -z "$MIHOMO" ] && [ -x "/Users/yancary/Library/Application Support/ClashMac
   MIHOMO="/Users/yancary/Library/Application Support/ClashMac/core/mihomo"
 fi
 if [ -n "$MIHOMO" ]; then
-  for f in anthropic-claude-extra bitget block bybit-eu direct-domain douyin-extra fakeip-filter plasma-one proxy test-domain; do
+  for f in anthropic-claude-extra bitget block bybit-eu direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain; do
     if [ ! -f "$f.mrs" ] || [ "$f.txt" -nt "$f.mrs" ]; then
       "$MIHOMO" convert-ruleset domain text "$f.txt" "$f.mrs"
       echo "$f.mrs: 已重新编译"

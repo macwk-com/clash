@@ -43,7 +43,6 @@
 +.ipaddress.me
 +.ip2proxy.com
 +.vpnapi.io
-+.l.google.com
 +.scamalytics.com
 +.ipqualityscore.com
 +.ipapi.is
@@ -52,3 +51,11 @@
 +.creepjs.com
 +.measurementlab.net
 +.measurement-lab.org
+
+# WebRTC 出口 IP 检测，仅匹配 Google STUN 服务及其备用主机
++.stun.l.google.com
+stun1.l.google.com
+stun2.l.google.com
+stun3.l.google.com
+stun4.l.google.com
+stun-anycast.l.google.com

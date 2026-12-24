@@ -45,7 +45,6 @@ DOMAIN-SUFFIX,whoisip.me
 DOMAIN-SUFFIX,ipaddress.me
 DOMAIN-SUFFIX,ip2proxy.com
 DOMAIN-SUFFIX,vpnapi.io
-DOMAIN-SUFFIX,l.google.com
 DOMAIN-SUFFIX,scamalytics.com
 DOMAIN-SUFFIX,ipqualityscore.com
 DOMAIN-SUFFIX,ipapi.is
@@ -54,6 +53,14 @@ DOMAIN-SUFFIX,pixelscan.net
 DOMAIN-SUFFIX,creepjs.com
 DOMAIN-SUFFIX,measurementlab.net
 DOMAIN-SUFFIX,measurement-lab.org
+
+# WebRTC 出口 IP 检测，仅匹配 Google STUN 服务及其备用主机
+DOMAIN-SUFFIX,stun.l.google.com
+DOMAIN,stun1.l.google.com
+DOMAIN,stun2.l.google.com
+DOMAIN,stun3.l.google.com
+DOMAIN,stun4.l.google.com
+DOMAIN,stun-anycast.l.google.com
 
 IP-CIDR,142.251.215.0/24,no-resolve
 IP-CIDR,74.125.250.0/24,no-resolve
