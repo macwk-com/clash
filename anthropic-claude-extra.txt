@@ -33,4 +33,5 @@ browser-intake-us5-datadoghq.com
 +.r.stripe.com
 +.challenges.cloudflare.com
 +.withpersona.com
++.frompersona.com
 +.yoti.com
