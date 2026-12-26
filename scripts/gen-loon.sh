@@ -2,6 +2,7 @@
 # 把 *.txt（mihomo 格式）转换成 Loon 规则集 loon/*.list（若检测到 mihomo 内核则同步重编有改动的 .mrs）
 # 用法：在仓库根目录执行 sh scripts/gen-loon.sh；改了 txt 之后重新跑一次再提交
 # 刷新 Loon 的开发工具主规则：sh scripts/gen-loon.sh --refresh-devtools [本地 category-dev.mrs]
+# 刷新 Loon 的 18+ 主规则：sh scripts/gen-loon.sh --refresh-adult [本地 category-porn.mrs]
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p loon
@@ -54,6 +55,7 @@ gen plasma-one             domain plasma-one.txt
 gen douyin-extra           domain douyin-extra.txt
 gen forum                  domain forum.txt
 gen devtools-extra         domain devtools-extra.txt
+gen adult-extra            domain adult-extra.txt
 gen test                   test_rules
 gen direct                 direct_rules
 
@@ -63,28 +65,35 @@ if [ -z "$MIHOMO" ] && [ -x "/Users/yancary/Library/Application Support/ClashMac
   MIHOMO="/Users/yancary/Library/Application Support/ClashMac/core/mihomo"
 fi
 # Loon 不直接读取 MRS。普通构建沿用已提交的快照，刷新时从 Mihomo 同一上游转换。
-if [ "${1:-}" = "--refresh-devtools" ]; then
-  [ -n "$MIHOMO" ] || { echo "刷新 DevTools 需要 mihomo" >&2; exit 1; }
+refresh_category() (
+  name=$1
+  category=$2
+  [ -n "$MIHOMO" ] || { echo "刷新 $name 需要 mihomo" >&2; exit 1; }
   tmp=$(mktemp -d)
   trap 'rm -rf "$tmp"' EXIT
-  url='https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev.mrs'
-  src=${2:-"$tmp/category-dev.mrs"}
-  if [ -z "${2:-}" ]; then
+  url="https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/$category.mrs"
+  src=${3:-"$tmp/$category.mrs"}
+  if [ -z "${3:-}" ]; then
     curl -fsSL --max-time 60 "$url" -o "$src"
   fi
-  "$MIHOMO" convert-ruleset domain mrs "$src" "$tmp/category-dev.txt"
-  test -s "$tmp/category-dev.txt"
+  "$MIHOMO" convert-ruleset domain mrs "$src" "$tmp/$category.txt"
+  test -s "$tmp/$category.txt"
   {
     echo "# 来源 $url"
-    echo "# 由 sh scripts/gen-loon.sh --refresh-devtools 生成"
-    domain "$tmp/category-dev.txt"
-  } > "$tmp/devtools.list"
-  grep -q '^DOMAIN' "$tmp/devtools.list"
-  mv "$tmp/devtools.list" loon/devtools.list
-fi
+    echo "# 由 sh scripts/gen-loon.sh --refresh-$name 生成"
+    domain "$tmp/$category.txt"
+  } > "$tmp/$name.list"
+  grep -q '^DOMAIN' "$tmp/$name.list"
+  mv "$tmp/$name.list" "loon/$name.list"
+)
+
+case "${1:-}" in
+  --refresh-devtools) refresh_category devtools category-dev "${2:-}" ;;
+  --refresh-adult)    refresh_category adult category-porn "${2:-}" ;;
+esac
 
 if [ -n "$MIHOMO" ]; then
-  for f in anthropic-claude-extra bitget block bybit-eu devtools-extra direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain; do
+  for f in adult-extra anthropic-claude-extra bitget block bybit-eu devtools-extra direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain; do
     if [ ! -f "$f.mrs" ] || [ "$f.txt" -nt "$f.mrs" ]; then
       "$MIHOMO" convert-ruleset domain text "$f.txt" "$f.mrs"
       echo "$f.mrs: 已重新编译"
