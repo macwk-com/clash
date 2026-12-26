@@ -17,7 +17,12 @@ cdn.growthbook.io
 +.muthos.com
 +.sillylittleguy.org
 
+# Sentry 共享域名，四端统一使用 Claude 出口
 +.sentry.io
++.getsentry.com
++.sentry-cdn.com
++.sentry.dev
+
 +.statsigapi.net
 +.us5.datadoghq.com
 browser-intake-us5-datadoghq.com

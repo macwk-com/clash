@@ -19,7 +19,12 @@ DOMAIN-SUFFIX,modelcontextprotocol.org
 DOMAIN-SUFFIX,muthos.com
 DOMAIN-SUFFIX,sillylittleguy.org
 
+# Sentry 共享域名，四端统一使用 Claude 出口
 DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,us5.datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com

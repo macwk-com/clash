@@ -16,6 +16,31 @@ DOMAIN-SUFFIX,52leju.com
 # ecoflow
 DOMAIN-SUFFIX,ecoflow.com
 
+# 与 DevTools 重叠的国内域名，保留国内分流
+DOMAIN-SUFFIX,cnpmjs.org
+DOMAIN-SUFFIX,jetbrains.com.cn
+DOMAIN-SUFFIX,www.redhat.com
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+
+# Apple CN 与 DevTools 重叠的下载和地图服务，四端统一走国内
+DOMAIN-SUFFIX,researchkit.cn
+DOMAIN-SUFFIX,researchkit.com.cn
+DOMAIN-SUFFIX,swiftui.cn
+DOMAIN-SUFFIX,swiftui.com.cn
+DOMAIN,devimages-cdn.apple.com
+DOMAIN,devstreaming-cdn.apple.com
+DOMAIN,download.developer.apple.com
+DOMAIN,cdn-cn.apple-mapkit.com
+DOMAIN,cdn-cn1.apple-mapkit.com
+DOMAIN,cdn-cn2.apple-mapkit.com
+DOMAIN,cdn-cn3.apple-mapkit.com
+DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,cdn.apple-mapkit.com
+DOMAIN,cdn1.apple-mapkit.com
+DOMAIN,cdn2.apple-mapkit.com
+DOMAIN,cdn3.apple-mapkit.com
+DOMAIN,cdn4.apple-mapkit.com
+
 # 其它国内网站域名
 DOMAIN-SUFFIX,ywyj.cn
 DOMAIN-SUFFIX,artd.pro

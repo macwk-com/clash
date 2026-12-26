@@ -1,6 +1,7 @@
 #!/bin/sh
 # 把 *.txt（mihomo 格式）转换成 Loon 规则集 loon/*.list（若检测到 mihomo 内核则同步重编有改动的 .mrs）
 # 用法：在仓库根目录执行 sh scripts/gen-loon.sh；改了 txt 之后重新跑一次再提交
+# 刷新 Loon 的开发工具主规则：sh scripts/gen-loon.sh --refresh-devtools [本地 category-dev.mrs]
 set -e
 cd "$(dirname "$0")/.."
 mkdir -p loon
@@ -52,6 +53,7 @@ gen bybit-eu               domain bybit-eu.txt
 gen plasma-one             domain plasma-one.txt
 gen douyin-extra           domain douyin-extra.txt
 gen forum                  domain forum.txt
+gen devtools-extra         domain devtools-extra.txt
 gen test                   test_rules
 gen direct                 direct_rules
 
@@ -60,8 +62,29 @@ MIHOMO="$(command -v mihomo 2>/dev/null || true)"
 if [ -z "$MIHOMO" ] && [ -x "/Users/yancary/Library/Application Support/ClashMac/core/mihomo" ]; then
   MIHOMO="/Users/yancary/Library/Application Support/ClashMac/core/mihomo"
 fi
+# Loon 不直接读取 MRS。普通构建沿用已提交的快照，刷新时从 Mihomo 同一上游转换。
+if [ "${1:-}" = "--refresh-devtools" ]; then
+  [ -n "$MIHOMO" ] || { echo "刷新 DevTools 需要 mihomo" >&2; exit 1; }
+  tmp=$(mktemp -d)
+  trap 'rm -rf "$tmp"' EXIT
+  url='https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev.mrs'
+  src=${2:-"$tmp/category-dev.mrs"}
+  if [ -z "${2:-}" ]; then
+    curl -fsSL --max-time 60 "$url" -o "$src"
+  fi
+  "$MIHOMO" convert-ruleset domain mrs "$src" "$tmp/category-dev.txt"
+  test -s "$tmp/category-dev.txt"
+  {
+    echo "# 来源 $url"
+    echo "# 由 sh scripts/gen-loon.sh --refresh-devtools 生成"
+    domain "$tmp/category-dev.txt"
+  } > "$tmp/devtools.list"
+  grep -q '^DOMAIN' "$tmp/devtools.list"
+  mv "$tmp/devtools.list" loon/devtools.list
+fi
+
 if [ -n "$MIHOMO" ]; then
-  for f in anthropic-claude-extra bitget block bybit-eu direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain; do
+  for f in anthropic-claude-extra bitget block bybit-eu devtools-extra direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain; do
     if [ ! -f "$f.mrs" ] || [ "$f.txt" -nt "$f.mrs" ]; then
       "$MIHOMO" convert-ruleset domain text "$f.txt" "$f.mrs"
       echo "$f.mrs: 已重新编译"
