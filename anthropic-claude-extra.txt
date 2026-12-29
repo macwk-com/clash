@@ -5,7 +5,6 @@ servd-anthropic-website.b-cdn.net
 
 cdn.growthbook.io
 
-+.anthropic.com.cn
 +.interface.feedback
 +.lcicat.org
 +.lcicollections.org
