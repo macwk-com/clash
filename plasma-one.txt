@@ -5,3 +5,6 @@
 plasmaone.onelink.me
 +.privy.io
 +.rain.xyz
+
+# 与现有 Privy 策略一致，仅补入其钱包 RPC 子树
++.rpc.privy.systems

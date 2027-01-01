@@ -1,0 +1,16 @@
+# Bybit 地区站和交易接口
++.bybit.tr
++.bybit.id
++.bybit.ae
++.bybitgeorgia.ge
+
+# Bybit 文档中的香港接口，按主机限定
+www.spark-fintech.com
+api.spark-fintech.com
+api-testnet.spark-fintech.com
+stream.spark-fintech.com
+
+# Binance 地区站与土耳其行情推送
++.binance.th
++.binance.tr
+stream-tr.2meta.app

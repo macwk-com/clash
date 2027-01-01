@@ -1,0 +1,2 @@
+# PayPal Fastlane / Braintree，含支付 API 及沙箱
++.braintree-api.com

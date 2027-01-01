@@ -9,7 +9,7 @@ import subprocess
 from tempfile import TemporaryDirectory, NamedTemporaryFile
 
 ROOT = Path(__file__).resolve().parents[1]
-DOMAIN = 'adult-extra anthropic-claude-extra bitget block devtools-extra direct-domain douyin-extra fakeip-filter forum plasma-one proxy test-domain'.split()
+DOMAIN = 'adult-extra anthropic-claude-extra bitget block crypto-extra devtools-extra direct-domain douyin-extra fakeip-filter forum paypal-extra plasma-one proxy test-domain'.split()
 IP = ['anthropic-ip', 'direct-ip', 'test-ip']
 UPSTREAM = {'devtools': 'category-dev', 'adult': 'category-porn'}
 MIHOMO = os.getenv('MIHOMO') or shutil.which('mihomo') or str(

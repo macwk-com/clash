@@ -14,3 +14,8 @@
 +.bitkeep.io
 +.bitkeep.top
 +.bitkeep.life
+
+# Bitget Wallet 开放 API、TON Connect 桥和移动端唤起链接
+bopenapi.bgwapi.io
+ton-connect-bridge.bgwapi.io
+bkcode.vip

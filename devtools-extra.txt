@@ -5,3 +5,6 @@
 +.dhi.io
 docker.elastic.co
 +.pkg.dev
+
+# Helm 官方安装包和 Chart 仓库
++.helm.sh

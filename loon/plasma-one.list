@@ -7,3 +7,6 @@ DOMAIN-SUFFIX,plasmascan.to
 DOMAIN,plasmaone.onelink.me
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,rain.xyz
+
+# 与现有 Privy 策略一致，仅补入其钱包 RPC 子树
+DOMAIN-SUFFIX,rpc.privy.systems

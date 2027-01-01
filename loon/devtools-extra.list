@@ -7,3 +7,6 @@ DOMAIN-SUFFIX,orbstack.dev
 DOMAIN-SUFFIX,dhi.io
 DOMAIN,docker.elastic.co
 DOMAIN-SUFFIX,pkg.dev
+
+# Helm 官方安装包和 Chart 仓库
+DOMAIN-SUFFIX,helm.sh

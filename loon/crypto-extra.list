@@ -1,0 +1,18 @@
+# 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
+
+# Bybit 地区站和交易接口
+DOMAIN-SUFFIX,bybit.tr
+DOMAIN-SUFFIX,bybit.id
+DOMAIN-SUFFIX,bybit.ae
+DOMAIN-SUFFIX,bybitgeorgia.ge
+
+# Bybit 文档中的香港接口，按主机限定
+DOMAIN,www.spark-fintech.com
+DOMAIN,api.spark-fintech.com
+DOMAIN,api-testnet.spark-fintech.com
+DOMAIN,stream.spark-fintech.com
+
+# Binance 地区站与土耳其行情推送
+DOMAIN-SUFFIX,binance.th
+DOMAIN-SUFFIX,binance.tr
+DOMAIN,stream-tr.2meta.app

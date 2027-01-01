@@ -29,7 +29,14 @@ python3 -B scripts/check.py --fetch
 - Loon 的 regional-cn.list 来自 upstream/regional-cn.txt，涵盖国区游戏下载、AWS、Azure、Nvidia、Apple 更新与部分下载服务。仅转换准确域名和后缀，保留 Apple 账号、购买和国际站点策略。不把 GeoSite 正则展开成整个共享 CDN。核对 [Apple 更新主机](https://support.apple.com/en-us/101555) 时同时检查登录和商店用例。
 - Copilot 专用主机参考 [GitHub 官方清单](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)，保留 api.github.com 的 GitHub 策略。镜像仓库参考 [Docker 官方清单](https://docs.docker.com/desktop/enterprise/allow-list/) 与 [Artifact Registry](https://cloud.google.com/artifact-registry/docs/docker/names)。
 - PCDN 条目参考 [Sukka 的规则](https://github.com/SukkaW/Surge/blob/master/Source/non_ip/reject-no-drop.conf)，只选具体主机或专用后缀。新增拦截时同步检查平台主站、普通 CDN 与下载域名。
-- 发布时先更新规则仓库，确认 CDN 可以下载新增的 direct-ip.list、regional-cn.list 和关键词文件，再更新配置仓库。现有设备需刷新订阅和规则集。
+- 发布时先更新规则仓库，确认 CDN 能下载配置引用的所有新增 MRS 和 Loon 列表，再更新配置仓库。现有设备需刷新订阅和规则集。
+
+## 金融和钱包域名
+
+- Bitget Wallet 的[开放 API](https://web3.bitget.com/en/docs/authentication)、[TON 桥](https://web3.bitget.com/en/docs/connect/adaptor/tonconnect)和[唤起链接](https://web3.bitget.com/en/docs/configuration/deeplink)按主机补齐。Plasma One 沿用现有 Privy 策略，补入 [Privy RPC](https://docs.privy.io/security/implementation-guide/content-security-policy)。其他应用调用同一服务时也会命中。
+- crypto-extra.txt 收录 [Bybit REST](https://bybit-exchange.github.io/docs/v5/guide)、[WebSocket](https://bybit-exchange.github.io/docs/v5/ws/connect)、[Binance TH](https://www.binance.th/api-docs/en/) 和 [Binance TR](https://www.binance.tr/apidocs/) 的地区接口。OKX、Bybit、Binance 的 GeoSite 分类在 cn 之前使用默认境外 DNS，连接仍由 Crypto 决定。
+- paypal-extra.txt 覆盖 [Braintree 支付 API](https://developer.paypal.com/braintree/docs/guides/fastlane/advanced-option)，解析跟随 PayPal。[Wise](https://docs.wise.com/guides/developer/environments) 和 [RedotPay](https://docs.redotpay.com/docs/en/api-reference/getting-started) 的沙箱以及 [Stripe Terminal](https://docs.stripe.com/ips) 的专用主机在四份配置中精确匹配。Loon 将 js.stripe.com 优先交给 Stripe，两端均保留 r.stripe.com 的 Claude 策略。
+- check.py 会从七个金融和交易所 GeoSite 分类提取域名，核对两端分流、Mihomo DNS，以及其他列表收录的更具体子域。Loon 独有的关键词或额外域名不自动扩展到 Mihomo。域名分流表只用于选择出口，不能用于判断网站真伪。
 
 ## 更新上游快照
 

@@ -1,0 +1,4 @@
+# 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
+
+# PayPal Fastlane / Braintree，含支付 API 及沙箱
+DOMAIN-SUFFIX,braintree-api.com

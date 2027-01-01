@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from build import IP, ROOT, UPSTREAM, category, generate, inputs, payload, publish
+from build import DOMAIN, IP, ROOT, UPSTREAM, category, generate, inputs, payload, publish
 from upstream import Domains, TAGS, load_sites, snapshots
 from update import CDN
 
@@ -167,6 +167,7 @@ def select(rules, host, fallback='-'):
 # 每张自维护表的条目及后缀样例都要落入预期策略组。
 OWNERS = {
     'adult-extra': 'Adult', 'anthropic-claude-extra': 'Claude', 'bitget': 'Bitget',
+    'crypto-extra': 'Crypto', 'paypal-extra': 'PayPal',
     'block': 'Block', 'devtools-extra': 'DevTools', 'direct-domain': '国内',
     'douyin-extra': '抖音', 'forum': 'Forum', 'plasma-one': 'Plasma One',
     'proxy': '国外', 'test-domain': 'Test',
@@ -174,6 +175,7 @@ OWNERS = {
 
 
 def managed(cfg, sites, rules, loon, dns, watch, errors):
+    require(set(OWNERS) == set(DOMAIN) - {'fakeip-filter'}, '每个自维护域名表都需要预期策略')
     all_inputs = inputs()
     count = 0
     for name, owner in OWNERS.items():
@@ -188,9 +190,12 @@ def managed(cfg, sites, rules, loon, dns, watch, errors):
             actual = select(rules, host), select(loon, host)
             if actual != (owner, owner):
                 errors.append(f'{name} {host} 期望 {owner}，实际 {actual}')
-            expected = {'Block': 'NXDOMAIN', 'Claude': 'Claude', '国内': 'DIRECT'}.get(owner)
+            expected = {'Block': 'NXDOMAIN', 'Claude': 'Claude', '国内': 'DIRECT',
+                        'PayPal': 'PayPal'}.get(owner)
             if expected and select(dns, host) != expected:
                 errors.append(f'{host} DNS 应为 {expected}')
+            if owner in ('Bitget', 'Plasma One', 'Crypto') and select(dns, host) in ('DIRECT', 'NXDOMAIN'):
+                errors.append(f'{host} 解析被国内或拦截规则覆盖')
     region = domains(all_inputs['regional-cn-loon'])
     for h in sorted(region.full | region.suffix | {'audit.' + v for v in region.suffix}):
         count += 1
@@ -198,6 +203,30 @@ def managed(cfg, sites, rules, loon, dns, watch, errors):
         if actual != ('国内', '国内'):
             errors.append(f'国区资源 {h} 落入 {actual}')
     print(f'核对 {count} 个自维护及兼容域名样例')
+
+
+def check_finance(sites, rules, loon, dns, errors):
+    owners = {'paypal': 'PayPal', 'wise': 'Wise', 'stripe': 'Stripe', 'redotpay': 'RedotPay',
+              'okx': 'Crypto', 'bybit': 'Crypto', 'binance': 'Crypto'}
+    # Also replay more specific hosts from other lists, e.g. OpenAI's js.stripe.com.
+    known = {h for _, table in rules + loon for h in table.suffix | table.full}
+    count = 0
+    for tag, owner in owners.items():
+        require(tag in sites, f'缺少金融分类 {tag}')
+        table = sites[tag]
+        cases = table.full | table.suffix | {'audit.' + h for h in table.suffix}
+        cases.update(h for h in known if table.match(h))
+        for host in sorted(cases):
+            count += 1
+            target = 'Claude' if host == 'r.stripe.com' or host.endswith('.r.stripe.com') else owner
+            actual = select(rules, host), select(loon, host)
+            if actual != (target, target):
+                errors.append(f'{tag} {host} 期望 {target}，实际 {actual}')
+            resolver = select(dns, host, 'default')
+            expected = {'PayPal': 'PayPal', 'Claude': 'Claude', 'Crypto': '美国-自动'}.get(target, 'default')
+            if resolver != expected:
+                errors.append(f'{tag} {host} DNS 期望 {expected}，实际 {resolver}')
+    print(f'核对 {count} 个金融和交易所域名样例，含其他上游的子域覆盖')
 
 
 def fake_domains(lines):
@@ -232,6 +261,12 @@ def check_fake(cfg, sites, dns, errors):
         require(provider['behavior'] == 'domain' and provider['url'].endswith('/' + file), k + ' 来源错误')
     cases = json.loads((ROOT / 'tests/fake-ip.json').read_text())
     require(set(cases) == {'real', 'fake', 'NXDOMAIN'}, 'Fake-IP 样例缺少分类')
+    # Exercise all local exceptions and blocks, including suffixes and single-label wildcards.
+    for name, expected in [('fakeip-filter', 'real'), ('block', 'NXDOMAIN')]:
+        table = domains(data[name])
+        hosts = table.full | table.suffix | {'audit.' + h for h in table.suffix}
+        probes = {h.replace('*', 'probe') for h in hosts}
+        cases[expected].extend(sorted(probes.difference(cases[expected])))
     seen = set()
     for expected, hosts in cases.items():
         for h in hosts:
@@ -325,6 +360,7 @@ def main():
         check_ip(cfg, errors)
         check_fake(cfg, sites, dns, errors)
         managed(cfg, sites, rules, loon, dns, watch, errors)
+        check_finance(sites, rules, loon, dns, errors)
         if stale:
             errors.append('上游快照有变动，请先对照 scripts/update.py 输出 ' + ', '.join(stale))
         require(not errors, '\n'.join(errors))
