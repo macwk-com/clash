@@ -1,0 +1,5 @@
+# 由 direct-ip.txt 自动生成，独立于国内策略组
+# 仅匹配指定服务器，其他地址继续按常规规则分流。
+IP-CIDR,45.89.235.86/32,no-resolve
+IP-CIDR,104.224.157.229/32,no-resolve
+IP-CIDR,162.211.228.199/32,no-resolve

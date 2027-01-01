@@ -2,3 +2,8 @@
 
 # OrbStack
 DOMAIN-SUFFIX,orbstack.dev
+
+# Docker Hardened Images、Elastic 镜像与 Google Artifact Registry
+DOMAIN-SUFFIX,dhi.io
+DOMAIN,docker.elastic.co
+DOMAIN-SUFFIX,pkg.dev

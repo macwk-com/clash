@@ -1,2 +1,7 @@
 # OrbStack
 +.orbstack.dev
+
+# Docker Hardened Images、Elastic 镜像与 Google Artifact Registry
++.dhi.io
+docker.elastic.co
++.pkg.dev

@@ -1,17 +1,16 @@
 # 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
 
-# NodeSeek
-DOMAIN-SUFFIX,nodeseek.com
-DOMAIN-SUFFIX,nodeseek.org
-DOMAIN-SUFFIX,nodeimage.com
-DOMAIN-SUFFIX,nodequality.com
-DOMAIN-SUFFIX,nodeget.com
-DOMAIN-SUFFIX,deepflood.com
-DOMAIN-SUFFIX,22112211.xyz
-
-# NodeLoc
+# NodeSeek 和 LINUX DO 由 GeoSite 与 Loon 构建脚本接管
 DOMAIN-SUFFIX,nodeloc.com
 
-# LINUX DO
-DOMAIN-SUFFIX,linux.do
+# GeoSite nodeseek
+DOMAIN-SUFFIX,22112211.xyz
+DOMAIN-SUFFIX,deepflood.com
+DOMAIN-SUFFIX,nodeget.com
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,nodequality.com
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,nodeseek.org
+# GeoSite linuxdo
 DOMAIN-SUFFIX,ldstatic.com
+DOMAIN-SUFFIX,linux.do

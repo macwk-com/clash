@@ -1,13 +1,12 @@
 # 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
 
 DOMAIN-SUFFIX,yalala.com
-DOMAIN-SUFFIX,whois.pconline.com.cn
+DOMAIN,whois.pconline.com.cn
 DOMAIN-SUFFIX,ipip.net
 DOMAIN-SUFFIX,ipinfo.io
-DOMAIN-SUFFIX,vultr.com
 DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,ipw.cn
-DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN,speed.cloudflare.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,speedcheck.org
 DOMAIN-SUFFIX,speedtest.net
@@ -16,14 +15,16 @@ DOMAIN-SUFFIX,dnscheck.tools
 DOMAIN-SUFFIX,whoer.net
 DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,browserleaks.org
+DOMAIN-SUFFIX,browserleaks.io
 DOMAIN-SUFFIX,browserleaks.net
 DOMAIN-SUFFIX,dnsleaktest.org
 DOMAIN-SUFFIX,1-b.net
 DOMAIN-SUFFIX,jsonp-ip.com
-DOMAIN-SUFFIX,sspanel.net
+# IP111 的检测 iframe 使用根域名 /ip.php
+DOMAIN,sspanel.net
 DOMAIN-SUFFIX,dnsleaktest.com
 DOMAIN-SUFFIX,browserscan.net
-DOMAIN-SUFFIX,surfshark.com
+DOMAIN-SUFFIX,browserscan.one
 DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,ipleak.net
 DOMAIN-SUFFIX,incolumitas.com
@@ -33,7 +34,6 @@ DOMAIN-SUFFIX,null-addr.org
 DOMAIN-SUFFIX,addr.tools
 DOMAIN-SUFFIX,ifconfig.me
 DOMAIN-SUFFIX,ip125.com
-DOMAIN-SUFFIX,skk.moe
 DOMAIN-SUFFIX,ip111.cn
 DOMAIN-SUFFIX,ping0.cc
 DOMAIN-SUFFIX,ip.sb
@@ -54,6 +54,27 @@ DOMAIN-SUFFIX,creepjs.com
 DOMAIN-SUFFIX,measurementlab.net
 DOMAIN-SUFFIX,measurement-lab.org
 
+# 公网地址回显与 Cloudflare Radar，精确匹配以免覆盖云平台其他服务
+# 选取 category-ip-geo-detect 中的专用检测服务，排除 DDNS 更新和综合平台
+DOMAIN,ip.me
+DOMAIN,ident.me
+DOMAIN,v4.ident.me
+DOMAIN,v6.ident.me
+DOMAIN,ipcheck.ing
+DOMAIN,ipwho.is
+DOMAIN,checkip.amazonaws.com
+DOMAIN,checkip.global.api.aws
+DOMAIN,icanhazip.com
+DOMAIN,ipv4.icanhazip.com
+DOMAIN,ipv6.icanhazip.com
+DOMAIN,ifconfig.co
+DOMAIN,ifconfig.io
+DOMAIN,ip4only.me
+DOMAIN,ip6only.me
+DOMAIN,ip-check-perf.radar.cloudflare.com
+DOMAIN,ipv4-check-perf.radar.cloudflare.com
+DOMAIN,ipv6-check-perf.radar.cloudflare.com
+
 # WebRTC 出口 IP 检测，仅匹配 Google STUN 服务及其备用主机
 DOMAIN-SUFFIX,stun.l.google.com
 DOMAIN,stun1.l.google.com
@@ -62,5 +83,54 @@ DOMAIN,stun3.l.google.com
 DOMAIN,stun4.l.google.com
 DOMAIN,stun-anycast.l.google.com
 
-IP-CIDR,142.251.215.0/24,no-resolve
-IP-CIDR,74.125.250.0/24,no-resolve
+# 检测页面与 API。Surfshark 的检测页和官网共用根域名
+DOMAIN,surfshark.com
+DOMAIN,ip.skk.moe
+DOMAIN,ip.api.skk.moe
+DOMAIN,ipv4-ip.api.skk.moe
+# Ookla 测速资源
+DOMAIN-SUFFIX,speedtest.app
+DOMAIN-SUFFIX,pingtest.net
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN,www.speedtest.net.cdn.cloudflare.net
+
+# Loon 3.2 兼容，逐个匹配 Vultr 测速主机，避免通配整个域名
+# https://cloudpickguide.com/vultr-speed-test/
+DOMAIN,ams-nl-ping.vultr.com
+DOMAIN,blr-in-ping.vultr.com
+DOMAIN,bom-in-ping.vultr.com
+DOMAIN,del-in-ping.vultr.com
+DOMAIN,fl-us-ping.vultr.com
+DOMAIN,fra-de-ping.vultr.com
+DOMAIN,ga-us-ping.vultr.com
+DOMAIN,hnd-jp-ping.vultr.com
+DOMAIN,hon-hi-us-ping.vultr.com
+DOMAIN,il-us-ping.vultr.com
+DOMAIN,jnb-za-ping.vultr.com
+DOMAIN,lax-ca-us-ping.vultr.com
+DOMAIN,lon-gb-ping.vultr.com
+DOMAIN,mad-es-ping.vultr.com
+DOMAIN,man-uk-ping.vultr.com
+DOMAIN,mel-au-ping.vultr.com
+DOMAIN,mex-mx-ping.vultr.com
+DOMAIN,mxp-it-ping.vultr.com
+DOMAIN,nj-us-ping.vultr.com
+DOMAIN,osk-jp-ping.vultr.com
+DOMAIN,par-fr-ping.vultr.com
+DOMAIN,sao-br-ping.vultr.com
+DOMAIN,scl-cl-ping.vultr.com
+DOMAIN,sel-kor-ping.vultr.com
+DOMAIN,sgp-ping.vultr.com
+DOMAIN,sjo-ca-us-ping.vultr.com
+DOMAIN,sto-se-ping.vultr.com
+DOMAIN,syd-au-ping.vultr.com
+DOMAIN,tlv-il-ping.vultr.com
+DOMAIN,tor-ca-ping.vultr.com
+DOMAIN,tx-us-ping.vultr.com
+DOMAIN,wa-us-ping.vultr.com
+DOMAIN,waw-pl-ping.vultr.com
+
+# Google 共享网段，仅作 UDP 19302 的 STUN 兜底。Mihomo 和 Loon 均须附加协议与端口条件。
+AND,((PROTOCOL,UDP),(DEST-PORT,19302),(IP-CIDR,142.251.215.0/24,no-resolve))
+AND,((PROTOCOL,UDP),(DEST-PORT,19302),(IP-CIDR,74.125.250.0/24,no-resolve))

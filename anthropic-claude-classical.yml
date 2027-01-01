@@ -1,6 +1,4 @@
 payload:
-  - DOMAIN-KEYWORD,anthropic
-  - DOMAIN-KEYWORD,claude
   - IP-ASN,399358,no-resolve
   - PROCESS-NAME,Claude
   - PROCESS-NAME,Claude.exe

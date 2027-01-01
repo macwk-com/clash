@@ -19,27 +19,17 @@ DOMAIN-SUFFIX,ecoflow.com
 # 与 DevTools 重叠的国内域名，保留国内分流
 DOMAIN-SUFFIX,cnpmjs.org
 DOMAIN-SUFFIX,jetbrains.com.cn
-DOMAIN-SUFFIX,www.redhat.com
+DOMAIN,www.redhat.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 
-# Apple CN 与 DevTools 重叠的下载和地图服务，四端统一走国内
-DOMAIN-SUFFIX,researchkit.cn
-DOMAIN-SUFFIX,researchkit.com.cn
-DOMAIN-SUFFIX,swiftui.cn
-DOMAIN-SUFFIX,swiftui.com.cn
-DOMAIN,devimages-cdn.apple.com
-DOMAIN,devstreaming-cdn.apple.com
-DOMAIN,download.developer.apple.com
-DOMAIN,cdn-cn.apple-mapkit.com
-DOMAIN,cdn-cn1.apple-mapkit.com
-DOMAIN,cdn-cn2.apple-mapkit.com
-DOMAIN,cdn-cn3.apple-mapkit.com
-DOMAIN,cdn-cn4.apple-mapkit.com
-DOMAIN,cdn.apple-mapkit.com
-DOMAIN,cdn1.apple-mapkit.com
-DOMAIN,cdn2.apple-mapkit.com
-DOMAIN,cdn3.apple-mapkit.com
-DOMAIN,cdn4.apple-mapkit.com
+# Apple 国内开发资源由脚本从上游交集生成，Azure 中国区优先于 DevTools
+DOMAIN-SUFFIX,azurecr.cn
+
+# 国内开发镜像，弥补 Loon 域名分类的缺口
+DOMAIN,goproxy.cn
+DOMAIN,mirrors.tuna.tsinghua.edu.cn
+DOMAIN,pypi.tuna.tsinghua.edu.cn
+DOMAIN,mirrors.ustc.edu.cn
 
 # 其它国内网站域名
 DOMAIN-SUFFIX,ywyj.cn
@@ -49,8 +39,6 @@ DOMAIN-SUFFIX,mtzs.top
 DOMAIN-SUFFIX,icecmspro.com
 DOMAIN-SUFFIX,yanhuopro.com
 DOMAIN-SUFFIX,czrct.com
-DOMAIN-SUFFIX,moji.com
-DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,jlc-jdgf.com
 DOMAIN-SUFFIX,pn532.com
 DOMAIN-SUFFIX,catlqbj.com
@@ -67,11 +55,21 @@ DOMAIN-SUFFIX,taoboss.com
 DOMAIN-SUFFIX,wayos.com
 DOMAIN-SUFFIX,juyouenglish.com
 
-IP-CIDR,43.231.145.10/32,no-resolve
-IP-CIDR,43.231.161.0/24,no-resolve
-
-IP-CIDR,103.73.220.0/24,no-resolve
-IP-CIDR,45.89.235.0/24,no-resolve
-IP-CIDR,162.211.228.0/24,no-resolve
-IP-CIDR,104.224.157.0/24,no-resolve
-IP-CIDR,185.248.86.0/24,no-resolve
+# GeoSite apple@cn ∩ category-dev
+DOMAIN-SUFFIX,researchkit.cn
+DOMAIN-SUFFIX,researchkit.com.cn
+DOMAIN-SUFFIX,swiftui.cn
+DOMAIN-SUFFIX,swiftui.com.cn
+DOMAIN,cdn-cn.apple-mapkit.com
+DOMAIN,cdn-cn1.apple-mapkit.com
+DOMAIN,cdn-cn2.apple-mapkit.com
+DOMAIN,cdn-cn3.apple-mapkit.com
+DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,cdn.apple-mapkit.com
+DOMAIN,cdn1.apple-mapkit.com
+DOMAIN,cdn2.apple-mapkit.com
+DOMAIN,cdn3.apple-mapkit.com
+DOMAIN,cdn4.apple-mapkit.com
+DOMAIN,devimages-cdn.apple.com
+DOMAIN,devstreaming-cdn.apple.com
+DOMAIN,download.developer.apple.com

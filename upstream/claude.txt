@@ -1,0 +1,14 @@
+# GeoSite sentry
++.getsentry.com
++.sentry-cdn.com
++.sentry.dev
++.sentry.io
+# GeoSite intercom
++.intercom.com
++.intercom.io
++.intercomassets.com
++.intercomcdn.com
+# GeoSite hcaptcha
++.botstop.com
++.hcaptcha.com
++.hcaptchastatus.com

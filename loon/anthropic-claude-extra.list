@@ -3,7 +3,6 @@
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,servd-anthropic-website.b-cdn.net
 
 DOMAIN,cdn.growthbook.io
 
@@ -18,22 +17,12 @@ DOMAIN-SUFFIX,modelcontextprotocol.org
 DOMAIN-SUFFIX,muthos.com
 DOMAIN-SUFFIX,sillylittleguy.org
 
-# Sentry 共享域名，四端统一使用 Claude 出口
-DOMAIN-SUFFIX,sentry.io
-DOMAIN-SUFFIX,getsentry.com
-DOMAIN-SUFFIX,sentry-cdn.com
-DOMAIN-SUFFIX,sentry.dev
-
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,us5.datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 
-DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,sift.com
 DOMAIN-SUFFIX,siftscience.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercom-messenger.com
 DOMAIN-SUFFIX,usefathom.com
 DOMAIN-SUFFIX,r.stripe.com
@@ -42,10 +31,27 @@ DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,frompersona.com
 DOMAIN-SUFFIX,yoti.com
 
+# GeoSite sentry
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io
+# GeoSite intercom
+DOMAIN-SUFFIX,intercom.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercomcdn.com
+# GeoSite hcaptcha
+DOMAIN-SUFFIX,botstop.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hcaptchastatus.com
+
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
 IP-ASN,399358,no-resolve
 
+# 个人选择的宽范围兜底，非官方 API 精确网段。覆盖官方入口 160.79.104.0/23、
+# 153.61.224.0/22 和 2607:6bc0::/48，另有 AS399358 兜底。保留域名优先规则。
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR,153.61.0.0/16,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve

@@ -1,15 +1,2 @@
-# NodeSeek
-+.nodeseek.com
-+.nodeseek.org
-+.nodeimage.com
-+.nodequality.com
-+.nodeget.com
-+.deepflood.com
-+.22112211.xyz
-
-# NodeLoc
+# NodeSeek 和 LINUX DO 由 GeoSite 与 Loon 构建脚本接管
 +.nodeloc.com
-
-# LINUX DO
-+.linux.do
-+.ldstatic.com

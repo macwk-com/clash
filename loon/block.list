@@ -38,7 +38,6 @@ DOMAIN-SUFFIX,pcdn-dispatch.iqiyi.com
 DOMAIN-SUFFIX,pcdn.iqiyi.com
 
 # --------- Alibaba (Youku, etc. - 优酷) ---------
-DOMAIN-SUFFIX,acs.youku.com
 DOMAIN-SUFFIX,pcdn.livelive.cn
 DOMAIN-SUFFIX,pcdn.volcvideo.com
 DOMAIN-SUFFIX,cibn-pcdn.youku.com
@@ -49,14 +48,13 @@ DOMAIN-SUFFIX,pcdn.youku.com
 # --------- Tencent (腾讯) ---------
 DOMAIN-SUFFIX,p.tencentmusic.com
 DOMAIN-SUFFIX,vlivep2p.tc.qq.com
-DOMAIN-SUFFIX,musicps.p2p.qq.com
 DOMAIN-SUFFIX,p2p.l.qq.com
 DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,p2p.vod.v.qq.com
 DOMAIN-SUFFIX,p2ptun.qq.com
+DOMAIN,tp2p.kg.qq.com
 DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
-DOMAIN-SUFFIX,twns.p2ptun.qq.com
 DOMAIN-SUFFIX,pcdn-a.l.qq.com
 DOMAIN-SUFFIX,pcdn-rt.l.qq.com
 DOMAIN-SUFFIX,pcdn.l.qq.com
@@ -69,18 +67,17 @@ DOMAIN-SUFFIX,upos-bstar-pcdn.bilivideo.com
 DOMAIN-SUFFIX,upos-sz-pcdn.bilivideo.com
 
 # --------- Xunlei (迅雷) ---------
-DOMAIN-SUFFIX,down.sandai.net
-DOMAIN-SUFFIX,hub.p2p.xunlei.com
 DOMAIN-SUFFIX,p2p.xunlei.com
 DOMAIN-SUFFIX,pcdn.cloud.xunlei.com
 
 # --------- Baidu (百度) ---------
-DOMAIN-SUFFIX,d.pcs.baidu.com
 DOMAIN-SUFFIX,p.bokecc.com
 DOMAIN-SUFFIX,p2p.baidupcs.com
 
 # --------- Douyu / Huya (斗鱼 / 虎牙) ---------
 DOMAIN-SUFFIX,p2p.huya.com
+DOMAIN,qn-cdnfile1pcdn.msstatic.com
+DOMAIN,livewebbs2pcdn.msstatic.com
 DOMAIN-SUFFIX,stun.douyucdn.cn
 DOMAIN-SUFFIX,stun.hitv.com
 DOMAIN-SUFFIX,stun1.douyucdn.cn
@@ -97,6 +94,10 @@ DOMAIN-SUFFIX,p2plog.douyucdn.cn
 DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
 
 # --------- 其他视频平台 ---------
+# 精确限制 P2P 调度和跟踪主机，保留平台主站及通用下载服务
+DOMAIN,p2p.tracker.tv.sohu.com
+DOMAIN,slb-p2p.vcloud.ks-live.com
+DOMAIN,p2p-punch.xxpkg.com
 DOMAIN-SUFFIX,pcdn.xmcdn.com
 DOMAIN-SUFFIX,pcdn.ksyun.com
 DOMAIN-SUFFIX,pcdn.mgtv.com
@@ -110,7 +111,6 @@ DOMAIN-SUFFIX,p2p.wanmei.com
 # --------- 智能硬件 (IoT) ---------
 DOMAIN-SUFFIX,gw.smart.jd.com
 DOMAIN-SUFFIX,router-app-api.jd.com
-DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,pandora.xiaomi.com
 DOMAIN-SUFFIX,p2p.mi.com
 DOMAIN-SUFFIX,data.mistat.xiaomi.com

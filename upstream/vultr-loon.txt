@@ -1,0 +1,35 @@
+# Loon 3.2 兼容，逐个匹配 Vultr 测速主机，避免通配整个域名
+# https://cloudpickguide.com/vultr-speed-test/
+ams-nl-ping.vultr.com
+blr-in-ping.vultr.com
+bom-in-ping.vultr.com
+del-in-ping.vultr.com
+fl-us-ping.vultr.com
+fra-de-ping.vultr.com
+ga-us-ping.vultr.com
+hnd-jp-ping.vultr.com
+hon-hi-us-ping.vultr.com
+il-us-ping.vultr.com
+jnb-za-ping.vultr.com
+lax-ca-us-ping.vultr.com
+lon-gb-ping.vultr.com
+mad-es-ping.vultr.com
+man-uk-ping.vultr.com
+mel-au-ping.vultr.com
+mex-mx-ping.vultr.com
+mxp-it-ping.vultr.com
+nj-us-ping.vultr.com
+osk-jp-ping.vultr.com
+par-fr-ping.vultr.com
+sao-br-ping.vultr.com
+scl-cl-ping.vultr.com
+sel-kor-ping.vultr.com
+sgp-ping.vultr.com
+sjo-ca-us-ping.vultr.com
+sto-se-ping.vultr.com
+syd-au-ping.vultr.com
+tlv-il-ping.vultr.com
+tor-ca-ping.vultr.com
+tx-us-ping.vultr.com
+wa-us-ping.vultr.com
+waw-pl-ping.vultr.com

@@ -1,7 +1,6 @@
 anthropic.auth0.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
-servd-anthropic-website.b-cdn.net
 
 cdn.growthbook.io
 
@@ -16,22 +15,12 @@ cdn.growthbook.io
 +.muthos.com
 +.sillylittleguy.org
 
-# Sentry 共享域名，四端统一使用 Claude 出口
-+.sentry.io
-+.getsentry.com
-+.sentry-cdn.com
-+.sentry.dev
-
 +.statsigapi.net
 +.us5.datadoghq.com
 browser-intake-us5-datadoghq.com
 
-+.hcaptcha.com
 +.sift.com
 +.siftscience.com
-+.intercom.io
-+.intercomcdn.com
-+.intercomassets.com
 +.intercom-messenger.com
 +.usefathom.com
 +.r.stripe.com

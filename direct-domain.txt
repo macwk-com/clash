@@ -17,27 +17,17 @@
 # 与 DevTools 重叠的国内域名，保留国内分流
 +.cnpmjs.org
 +.jetbrains.com.cn
-+.www.redhat.com
+www.redhat.com
 gitlab-assets.oss-cn-hongkong.aliyuncs.com
 
-# Apple CN 与 DevTools 重叠的下载和地图服务，四端统一走国内
-+.researchkit.cn
-+.researchkit.com.cn
-+.swiftui.cn
-+.swiftui.com.cn
-devimages-cdn.apple.com
-devstreaming-cdn.apple.com
-download.developer.apple.com
-cdn-cn.apple-mapkit.com
-cdn-cn1.apple-mapkit.com
-cdn-cn2.apple-mapkit.com
-cdn-cn3.apple-mapkit.com
-cdn-cn4.apple-mapkit.com
-cdn.apple-mapkit.com
-cdn1.apple-mapkit.com
-cdn2.apple-mapkit.com
-cdn3.apple-mapkit.com
-cdn4.apple-mapkit.com
+# Apple 国内开发资源由脚本从上游交集生成，Azure 中国区优先于 DevTools
++.azurecr.cn
+
+# 国内开发镜像，弥补 Loon 域名分类的缺口
+goproxy.cn
+mirrors.tuna.tsinghua.edu.cn
+pypi.tuna.tsinghua.edu.cn
+mirrors.ustc.edu.cn
 
 # 其它国内网站域名
 +.ywyj.cn
@@ -47,8 +37,6 @@ cdn4.apple-mapkit.com
 +.icecmspro.com
 +.yanhuopro.com
 +.czrct.com
-+.moji.com
-+.mmstat.com
 +.jlc-jdgf.com
 +.pn532.com
 +.catlqbj.com
