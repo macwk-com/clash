@@ -1,3 +1,9 @@
+# OKX 交易页脚本
+contentmx.okcoin.com
+
+# Bitget 和 Bybit 共用的服务，DNS 随交易所规则优先于 cn
+www.turingfraud.net
+
 # Bybit 地区站和交易接口
 +.bybit.tr
 +.bybit.id
@@ -9,6 +15,11 @@ www.spark-fintech.com
 api.spark-fintech.com
 api-testnet.spark-fintech.com
 stream.spark-fintech.com
+
+# Bybit 日本区 REST、测试环境和行情推送
+api.manepa.jp
+api-testnet.manepa.jp
+stream.manepa.jp
 
 # Binance 地区站与土耳其行情推送
 +.binance.th

@@ -22,9 +22,13 @@
     "api.anthropic.com", "claude.ai", "api.githubcopilot.com", "api-license.orbstack.dev",
     "store.steampowered.com", "www.nintendo.com", "www.youtube.com", "www.cloudflare.com",
     "bopenapi.bgwapi.io", "ton-connect-bridge.bgwapi.io", "bkcode.vip", "api.bitget.com",
+    "api-web.bitkeep.fun", "bopenapi-ws.bgwapi.io", "img.gurenla.com", "www.turingfraud.net",
+    "contentmx.okcoin.com", "api.manepa.jp", "cdn.workos.com", "images.stripeassets.com",
+    "upos-sz-302kodo.bilivideo.com", "random123.ipv4.surfsharkdns.com",
     "payments.braintree-api.com", "js.stripe.com", "r.stripe.com", "api.wise.com",
     "mainnet.rpc.privy.systems", "stream.bybit.tr", "oklink.com", "api.binance.th", "pay.redotpay.com",
     "notstun.example.org", "a.b.c.xboxlive.com", "miwifi.com.example.org", "www.qq.com"
   ],
-  "NXDOMAIN": ["musicps.p2p.qq.com", "stun.douyucdn.cn", "tp2p.kg.qq.com", "qn-cdnfile1pcdn.msstatic.com"]
+  "NXDOMAIN": ["musicps.p2p.qq.com", "stun.douyucdn.cn", "tp2p.kg.qq.com", "qn-cdnfile1pcdn.msstatic.com",
+    "mcdn.bilivideo.com", "edge.mcdn.bilivideo.com"]
 }

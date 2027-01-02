@@ -83,6 +83,8 @@ stun-anycast.l.google.com
 
 # 检测页面与 API。Surfshark 的检测页和官网共用根域名
 surfshark.com
+# BrowserScan 使用随机子域名检测 IPv4
++.ipv4.surfsharkdns.com
 ip.skk.moe
 ip.api.skk.moe
 ipv4-ip.api.skk.moe

@@ -6,6 +6,7 @@ DOMAIN-SUFFIX,bitgetapp.com
 DOMAIN-SUFFIX,bitgetapps.com
 DOMAIN-SUFFIX,bgbstatic.com
 DOMAIN-SUFFIX,bgstatic.com
+DOMAIN,img.gurenla.com
 DOMAIN-SUFFIX,btsgtm.com
 DOMAIN-SUFFIX,bwb.global
 DOMAIN-SUFFIX,bgw.live
@@ -17,7 +18,9 @@ DOMAIN-SUFFIX,bitkeep.io
 DOMAIN-SUFFIX,bitkeep.top
 DOMAIN-SUFFIX,bitkeep.life
 
-# Bitget Wallet 开放 API、TON Connect 桥和移动端唤起链接
+# Bitget Wallet 网页接口、开放 API、行情推送、TON Connect 桥和移动端唤起链接
+DOMAIN,api-web.bitkeep.fun
 DOMAIN,bopenapi.bgwapi.io
+DOMAIN,bopenapi-ws.bgwapi.io
 DOMAIN,ton-connect-bridge.bgwapi.io
 DOMAIN,bkcode.vip

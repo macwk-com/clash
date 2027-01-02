@@ -1,5 +1,11 @@
 # 由 scripts/gen-loon.sh 自动生成，请修改 *.txt 后重新生成
 
+# OKX 交易页脚本
+DOMAIN,contentmx.okcoin.com
+
+# Bitget 和 Bybit 共用的服务，DNS 随交易所规则优先于 cn
+DOMAIN,www.turingfraud.net
+
 # Bybit 地区站和交易接口
 DOMAIN-SUFFIX,bybit.tr
 DOMAIN-SUFFIX,bybit.id
@@ -11,6 +17,11 @@ DOMAIN,www.spark-fintech.com
 DOMAIN,api.spark-fintech.com
 DOMAIN,api-testnet.spark-fintech.com
 DOMAIN,stream.spark-fintech.com
+
+# Bybit 日本区 REST、测试环境和行情推送
+DOMAIN,api.manepa.jp
+DOMAIN,api-testnet.manepa.jp
+DOMAIN,stream.manepa.jp
 
 # Binance 地区站与土耳其行情推送
 DOMAIN-SUFFIX,binance.th

@@ -10,3 +10,9 @@ DOMAIN-SUFFIX,pkg.dev
 
 # Helm 官方安装包和 Chart 仓库
 DOMAIN-SUFFIX,helm.sh
+
+# Gradle Wrapper、插件仓库及重定向下载、Maven Central
+DOMAIN,services.gradle.org
+DOMAIN,plugins.gradle.org
+DOMAIN,plugins-artifacts.gradle.org
+DOMAIN,repo1.maven.org

@@ -59,6 +59,7 @@ tp2p.kg.qq.com
 
 # --------- Bilibili (B站) ---------
 +.mcdn.bilivideo.cn
++.mcdn.bilivideo.com
 +.p2p.bilibili.com
 +.pcdn.bilibili.com
 +.upos-bstar-pcdn.bilivideo.com

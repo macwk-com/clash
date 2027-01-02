@@ -51,6 +51,12 @@ def configs(folder):
     require(order.index('GEOSITE,youtube,YouTube') < order.index(STUN)
             < order.index('GEOSITE,google,Google'), 'Google 共享测试网段位置错误')
     require([r for r in order if 'TEST / IP' in r] == [STUN], '测试网段须限定 UDP 19302')
+    policy = cfg['dns']['nameserver-policy']
+    keys = list(policy)
+    for key in ('geosite:okx,bybit,binance', 'rule-set:Crypto Extra / Domain'):
+        require(key in policy and 'geosite:cn' in policy and keys.index(key) < keys.index('geosite:cn')
+                and policy[key] == cfg['dns']['nameserver'],
+                f'{key} 应在 cn 之前使用默认境外 DNS')
     for name in ['Direct / IP', 'Claude / IP', 'Claude / Classical']:
         require(any(r.startswith('RULE-SET,' + name + ',') and r.endswith(',no-resolve')
                     for r in order), '缺少 no-resolve ' + name)
@@ -191,10 +197,10 @@ def managed(cfg, sites, rules, loon, dns, watch, errors):
             if actual != (owner, owner):
                 errors.append(f'{name} {host} 期望 {owner}，实际 {actual}')
             expected = {'Block': 'NXDOMAIN', 'Claude': 'Claude', '国内': 'DIRECT',
-                        'PayPal': 'PayPal'}.get(owner)
+                        'PayPal': 'PayPal', 'Crypto': '美国-自动'}.get(owner)
             if expected and select(dns, host) != expected:
                 errors.append(f'{host} DNS 应为 {expected}')
-            if owner in ('Bitget', 'Plasma One', 'Crypto') and select(dns, host) in ('DIRECT', 'NXDOMAIN'):
+            if owner in ('Bitget', 'Plasma One') and select(dns, host) in ('DIRECT', 'NXDOMAIN'):
                 errors.append(f'{host} 解析被国内或拦截规则覆盖')
     region = domains(all_inputs['regional-cn-loon'])
     for h in sorted(region.full | region.suffix | {'audit.' + v for v in region.suffix}):

@@ -85,6 +85,8 @@ DOMAIN,stun-anycast.l.google.com
 
 # 检测页面与 API。Surfshark 的检测页和官网共用根域名
 DOMAIN,surfshark.com
+# BrowserScan 使用随机子域名检测 IPv4
+DOMAIN-SUFFIX,ipv4.surfsharkdns.com
 DOMAIN,ip.skk.moe
 DOMAIN,ip.api.skk.moe
 DOMAIN,ipv4-ip.api.skk.moe

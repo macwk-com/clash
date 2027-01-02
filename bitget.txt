@@ -4,6 +4,7 @@
 +.bitgetapps.com
 +.bgbstatic.com
 +.bgstatic.com
+img.gurenla.com
 +.btsgtm.com
 +.bwb.global
 +.bgw.live
@@ -15,7 +16,9 @@
 +.bitkeep.top
 +.bitkeep.life
 
-# Bitget Wallet 开放 API、TON Connect 桥和移动端唤起链接
+# Bitget Wallet 网页接口、开放 API、行情推送、TON Connect 桥和移动端唤起链接
+api-web.bitkeep.fun
 bopenapi.bgwapi.io
+bopenapi-ws.bgwapi.io
 ton-connect-bridge.bgwapi.io
 bkcode.vip

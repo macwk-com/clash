@@ -61,6 +61,7 @@ DOMAIN-SUFFIX,pcdn.l.qq.com
 
 # --------- Bilibili (B站) ---------
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
 DOMAIN-SUFFIX,p2p.bilibili.com
 DOMAIN-SUFFIX,pcdn.bilibili.com
 DOMAIN-SUFFIX,upos-bstar-pcdn.bilivideo.com

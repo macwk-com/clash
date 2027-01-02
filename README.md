@@ -37,6 +37,13 @@ python3 -B scripts/check.py --fetch
 - crypto-extra.txt 收录 [Bybit REST](https://bybit-exchange.github.io/docs/v5/guide)、[WebSocket](https://bybit-exchange.github.io/docs/v5/ws/connect)、[Binance TH](https://www.binance.th/api-docs/en/) 和 [Binance TR](https://www.binance.tr/apidocs/) 的地区接口。OKX、Bybit、Binance 的 GeoSite 分类在 cn 之前使用默认境外 DNS，连接仍由 Crypto 决定。
 - paypal-extra.txt 覆盖 [Braintree 支付 API](https://developer.paypal.com/braintree/docs/guides/fastlane/advanced-option)，解析跟随 PayPal。[Wise](https://docs.wise.com/guides/developer/environments) 和 [RedotPay](https://docs.redotpay.com/docs/en/api-reference/getting-started) 的沙箱以及 [Stripe Terminal](https://docs.stripe.com/ips) 的专用主机在四份配置中精确匹配。Loon 将 js.stripe.com 优先交给 Stripe，两端均保留 r.stripe.com 的 Claude 策略。
 - check.py 会从七个金融和交易所 GeoSite 分类提取域名，核对两端分流、Mihomo DNS，以及其他列表收录的更具体子域。Loon 独有的关键词或额外域名不自动扩展到 Mihomo。域名分流表只用于选择出口，不能用于判断网站真伪。
+- [Bitget Wallet 行情 WebSocket](https://web3.bitget.com/en/docs/market/websocket)、钱包网页 API 和图片资源按主机匹配。OKX 的 contentmx.okcoin.com、Bybit 日本区接口和多家交易所共用的 www.turingfraud.net 归 Crypto。Mihomo 在 cn 之前将 Crypto Extra 交给默认境外 DNS。Loon 只同步分流，保留独立的 DNS 设置。
+
+## 共享服务与精确匹配
+
+- [OpenAI 网络清单](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)中的六个 WorkOS 主机由 Mihomo 精确匹配，Loon 使用 OpenAI 订阅。其他租户不扩大匹配，Stripe 图片主机两端单独指定。共享主机上的所有请求都会使用同一策略。
+- [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html)、[插件仓库和重定向下载](https://plugins.gradle.org/docs/mirroring)及 repo1.maven.org 只补具体主机。BrowserScan 的随机检测主机只匹配 ipv4.surfsharkdns.com 及其子域，Test 不改变 DNS 出口。
+- B 站仅在现有规则上增加 mcdn.bilivideo.com 后缀。保留 upos-sz-302kodo 和 upos-sz-302ppio 的普通视频分流，防止扩大拦截范围。
 
 ## 更新上游快照
 

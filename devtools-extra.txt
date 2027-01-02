@@ -8,3 +8,9 @@ docker.elastic.co
 
 # Helm 官方安装包和 Chart 仓库
 +.helm.sh
+
+# Gradle Wrapper、插件仓库及重定向下载、Maven Central
+services.gradle.org
+plugins.gradle.org
+plugins-artifacts.gradle.org
+repo1.maven.org
